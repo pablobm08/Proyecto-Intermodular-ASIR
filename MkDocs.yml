@@ -1,0 +1,11 @@
+site_name: Proyecto Intermodular ASIR
+theme:
+  name: material
+  language: es
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - toc.follow
+nav:
+  - Inicio: index.md
+  - RA1 - Planteamiento del reto: ra1.md
