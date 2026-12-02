@@ -1,6 +1,7 @@
 # Proyecto Intermodular — 2.º ASIR
 
-Documentación técnica del proyecto de infraestructura de TI y plataforma web centralizada para la **Asociación de Fabricantes de Alfombras de Crevillent (UNIFAM)**.
+Documentación técnica del proyecto **Infraestructura integral de TI y plataforma web centralizada para la Asociación de Fabricantes de Alfombras de Crevillent (UNIFAM)**.
 
-## Estructura del proyecto
-* **RA1:** Planteamiento del reto, análisis del contexto, alcance y matriz de trazabilidad de requisitos.
+## Contenido publicado (RA1)
+* **1. Introducción:** Título del reto, contexto de la organización, problemática detectada, objetivos y mapa de interesados.
+* **2. Análisis, Alcance y Requisitos:** Elección de propuesta, análisis del entorno y DAFO, definición de alcance (plataforma Docker) y matriz de trazabilidad por módulos de ASIR.
