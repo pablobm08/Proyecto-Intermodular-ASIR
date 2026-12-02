@@ -12,6 +12,5 @@ Consulta la memoria técnica formateada directamente desde aquí:
 ## Estructura del repositorio
 * `docs/index.md`: Portada de la documentación.
 * `docs/01_introduccion.md`: Caracterización inicial del reto, contexto, problemática, objetivos e interesados (RA1).
-* `docs/02_alcance_requisitos.md`: Análisis del entorno, DAFO, alcance técnico (Docker), requisitos y matriz de trazabilidad (RA1).
 * `mkdocs.yml`: Configuración del sitio con Material for MkDocs.
 * `.github/workflows/deploy.yml`: Despliegue automático mediante GitHub Actions.
