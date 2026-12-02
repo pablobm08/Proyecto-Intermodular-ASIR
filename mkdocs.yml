@@ -5,4 +5,3 @@ theme:
 nav:
   - Inicio: index.md
   - Introducción: 01_introduccion.md
-  - Análisis, Alcance y Requisitos: 02_alcance_requisitos.md
