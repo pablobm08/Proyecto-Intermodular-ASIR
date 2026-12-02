@@ -2,6 +2,9 @@
 
 Documentación técnica del proyecto **Infraestructura integral de TI y plataforma web centralizada para la Asociación de Fabricantes de Alfombras de Crevillent (UNIFAM)**.
 
+Alumno: Pablo Balbás Martín
+Tutor: Lidia Amor Pintado
+
 ## Web de documentación
 Consulta la memoria técnica formateada directamente desde aquí:
 * **[Ver documentación online (GitHub Pages)](https://pablobm08.github.io/Proyecto-Intermodular-ASIR/)**
