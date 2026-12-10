@@ -1,39 +1,39 @@
 # 1. Introducción
 
 ## 1.1. Título del reto
-**Diseño e implementación de una infraestructura integral de TI y plataforma web centralizada de catálogo para la Asociación de Fabricantes de Alfombras de Crevillent (UNIFAM).**
+**Diseño e implementación de una infraestructura integral de TI y plataforma web de gestión para un club de deportes de contacto en Talavera de la Reina.**
 
 ## 1.2. Contexto
-UNIFAM es la asociación empresarial que representa y agrupa a más de 15 empresas fabricantes de alfombras, moquetas y revestimientos textiles ubicadas en Crevillent (Alicante). Su actividad principal se centra en la representación institucional del sector, la defensa de los intereses comunes de sus asociados y la promoción comercial conjunta tanto a nivel nacional como internacional.
+Situado en Talavera de la Reina, este club deportivo local ofrece entrenamientos regulares de disciplinas de contacto (kickboxing, boxeo y K1) tanto a nivel recreativo como de competición, contando con un equipo de entrenadores y más de un centenar de socios activos.
 
-Actualmente, aunque algunas empresas asociadas cuentan con canales digitales propios de forma aislada, la asociación como entidad carece de una infraestructura tecnológica centralizada que dé soporte a su gestión interna y a la difusión conjunta de la oferta de todos sus miembros.
+Aunque la actividad del gimnasio ha crecido de forma constante en número de inscritos y turnos de entrenamiento, toda su gestión administrativa, el control de asistencia y la comunicación con los deportistas siguen apoyándose en métodos manuales y canales informales, sin una estructura tecnológica centralizada.
 
 ## 1.3. Problemática o necesidad
-La ausencia de una infraestructura tecnológica propia y de herramientas centralizadas genera las siguientes necesidades y problemas operativos en la asociación:
+El crecimiento de socios y actividades sin una infraestructura organizativa y digital adecuada genera los siguientes problemas operativos en el día a día del club:
 
-* **Carencia de infraestructura central:** La asociación no dispone de recursos propios para alojar información corporativa, gestionar comunicaciones internas ni centralizar servicios digitales para sus asociados.
-* **Dispersión de la información comercial:** Cada empresa fabricante gestiona y distribuye su catálogo de productos por separado en formatos heterogéneos (documentos PDF, hojas de cálculo o sitios individuales), lo que impide ofrecer una visión unificada del sector.
-* **Dificultad de búsqueda y visibilidad online:** Los clientes potenciales, distribuidores e interioristas no disponen de un punto de acceso único donde consultar, comparar y filtrar toda la oferta textil de Crevillent de manera ágil.
-* **Falta de control de acceso y respaldo de la información:** Al no existir un sistema centralizado de gestión, tampoco se cuenta con mecanismos homogéneos para proteger los datos de la asociación ni garantizar su recuperación ante pérdidas accidentales.
+* **Control manual de socios y cuotas:** Las altas, bajas, renovaciones de mensualidades y comprobantes de pago se anotan en fichas físicas o documentos sueltos, lo que provoca errores administrativos y dificulta saber al instante qué abonados están al corriente de pago.
+* **Descontrol de aforo y asistencia a clases:** Al no existir un sistema previo de reserva de plaza ni un registro ágil de asistencia, en las horas punta se producen desajustes de aforo en la sala y resulta complicado organizar los grupos por nivel.
+* **Comunicación dispersa y falta de visibilidad:** Los horarios actualizados, cambios de última hora, seminarios y avisos de veladas o competiciones se difunden por grupos de mensajería desordenados, perdiéndose información importante; además, el club carece de un espacio oficial para atraer nuevos alumnos en Talavera.
+* **Riesgo de pérdida y exposición de datos personales:** Al manejar información personal, certificados de aptitud física/seguro deportivo y datos de menores sin políticas centralizadas de control de acceso ni copias de respaldo periódicas, existe riesgo de extravío de información y de incumplimiento en materia de protección de datos.
 
 ## 1.4. Objetivos
 
 ### Objetivo general
-Dotar a la asociación UNIFAM de una infraestructura tecnológica centralizada, segura y escalable que soporte su operativa interna y permita ofrecer un catálogo digital unificado para todas sus empresas asociadas.
+Dotar al club de deportes de contacto de Talavera de la Reina de una infraestructura tecnológica centralizada, segura y fácil de administrar que automatice la gestión interna de socios, reservas y cuotas, y mejore su comunicación y visibilidad externa.
 
 ### Objetivos específicos
-1. Establecer una infraestructura base centralizada que permita gestionar los recursos y comunicaciones de la asociación de forma ordenada y segura.
-2. Unificar en un único espacio digital la oferta comercial y las fichas técnicas de los productos de las más de 15 empresas asociadas.
-3. Facilitar a los usuarios finales y profesionales del sector la búsqueda y el filtrado rápido de productos por fabricante y características.
-4. Proporcionar a cada empresa asociada un espacio de gestión independiente y seguro para mantener actualizado su propio catálogo.
-5. Garantizar la disponibilidad, integridad y confidencialidad de la información mediante políticas de control de acceso y copias de respaldo periódicas.
+1. Centralizar en un único sistema seguro el registro de socios, el historial de mensualidades y el estado de licencias federativas o seguros deportivos.
+2. Habilitar un espacio privado para que los abonados consulten horarios, reserven plaza en las sesiones de entrenamiento y reciban avisos oficiales del club.
+3. Facilitar a los entrenadores y a la dirección del centro el control diario de asistencia, aforos por clase y gestión de incidencias.
+4. Ofrecer un canal informativo público y actualizado con las disciplinas, tarifas, ubicación y eventos o veladas del club en Talavera.
+5. Garantizar la confidencialidad, integridad y disponibilidad de los datos personales de los socios mediante controles de acceso diferenciados por perfil y mecanismos periódicos de respaldo.
 
 ## 1.5. Interesados
 
 | Interesado | Relación con el proyecto | Necesidad principal |
 | :--- | :--- | :--- |
-| **Junta Directiva de UNIFAM** | Patrocinador y entidad promotora del proyecto. | Modernizar la imagen digital de la asociación, centralizar la gestión y optimizar los costes operativos. |
-| **Empresas asociadas (+15 fabricantes)** | Usuarios gestores de contenido dentro de la plataforma. | Disponer de un acceso sencillo y seguro para publicar y actualizar sus propios catálogos de forma autónoma. |
-| **Equipo técnico / Administrador ASIR** | Responsable del diseño, despliegue y mantenimiento del sistema. | Contar con requisitos claros para construir una arquitectura modular, segura y fácil de administrar. |
-| **Clientes, distribuidores e interioristas** | Usuarios finales que consultan la oferta del sector. | Encontrar, comparar y filtrar productos de distintos fabricantes de Crevillent en un único lugar y desde cualquier dispositivo. |
-| **Instituciones públicas y ferias sectoriales** | Entidades colaboradoras en la promoción económica local. | Contar con un escaparate digital oficial de referencia que impulse la marca del sector alfombrista de Crevillent. |
+| **Dirección / Junta del club** | Promotor y responsable de la gestión económica y administrativa del centro. | Llevar un control claro de altas, bajas y cobros de mensualidades, reducir carga administrativa y proyectar una imagen profesional en Talavera. |
+| **Entrenadores y monitores** | Personal técnico encargado de impartir las sesiones y organizar los grupos. | Conocer con antelación el listado de asistentes y el aforo de cada clase para planificar los entrenamientos de forma segura y ordenada. |
+| **Socios y deportistas** | Usuarios habituales de las instalaciones y actividades del club. | Consultar horarios y tarifas fácilmente, reservar plaza en sus clases y recibir avisos fiables sobre cambios o competiciones. |
+| **Equipo técnico / Administrador ASIR** | Responsable del diseño, despliegue y mantenimiento de la solución. | Disponer de requisitos funcionales y de seguridad bien definidos para construir una infraestructura fiable, escalable y fácil de mantener. |
+| **Nuevos interesados y público local** | Vecinos de Talavera y comarca que buscan iniciarse en deportes de contacto o asistir a veladas. | Encontrar información clara sobre disciplinas, horarios de prueba, tarifas y eventos del club desde cualquier dispositivo. |
